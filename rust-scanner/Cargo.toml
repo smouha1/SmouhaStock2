@@ -1,0 +1,15 @@
+[package]
+name = "smouha-barcode-rust"
+version = "5.13.0"
+edition = "2021"
+description = "Smouha Stock v5.13 Pure no_std Rust WebAssembly 1D Barcode Signal Processor (3-Row Vertical Denoising, 1D Integral Bradley-Roth Adaptive Thresholding & Sub-Pixel Run-Length Encoding)"
+
+[lib]
+crate-type = ["cdylib"]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
